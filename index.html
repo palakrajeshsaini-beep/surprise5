@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Raj ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: white;
+  text-align: center;
+}
+
+/* box */
+.container {
+  max-width: 600px;
+  padding: 20px;
+}
+
+/* heading */
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 50px;
+}
+
+/* text */
+#message {
+  opacity: 0;
+  transition: opacity 2s ease;
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+/* button */
+button {
+  padding: 15px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  background: white;
+  color: #ff4d88;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px white;
+}
+
+/* hearts */
+.heart {
+  position: absolute;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  0% { transform: translateY(-10vh); opacity: 1; }
+  100% { transform: translateY(100vh); opacity: 0; }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Palak ❤️ Raj</h1>
+
+<p>Hey Raj... I made this just for you 💖</p>
+
+<button onclick="startLove()">Open My Heart 💌</button>
+
+<div id="message">
+  Raj... 💖<br><br>
+
+  tum meri life ke pehle insaan ho jisse mujhe sach me pyaar hua hai…  
+  aur main chahti hoon ki tum hi meri life ke aakhri bhi raho ❤️<br><br>
+
+  tum mere liye sirf ek person nahi ho…  
+  tum meri happiness ho, meri smile ho 😊<br><br>
+
+  jab tum baat karte ho na, sab kuch better lagne lagta hai…  
+  aur jab tum nahi hote, sab thoda sa adhoora lagta hai 🥺<br><br>
+
+  tum meri life me bohot special ho…  
+  jitna shayad main words me kabhi explain bhi nahi kar paungi 💕<br><br>
+
+  bas itna samajh lo…  
+  you really mean a lot to me ❤️<br><br>
+
+  Forever yours,  
+  Palak 💖
+</div>
+
+</div>
+
+<!-- music -->
+<audio id="song">
+  <source src="https://drive.google.com/uc?export=download&id=1_QYIxBfXiucFHycLnDbfVCZKjE-kj_0Q" type="audio/mpeg">
+</audio>
+
+<script>
+function startLove() {
+  document.getElementById("message").style.opacity = "1";
+
+  // play music
+  document.getElementById("song").play();
+
+  // hearts rain
+  for (let i = 0; i < 50; i++) {
+    let heart = document.createElement("div");
+    heart.innerHTML = ["❤️","💖","💗","💓"][Math.floor(Math.random()*4)];
+    heart.className = "heart";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = Math.random() * 20 + 20 + "px";
+    heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
+    document.body.appendChild(heart);
+  }
+}
+</script>
+
+</body>
+</html>
